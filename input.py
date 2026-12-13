@@ -1,0 +1,6 @@
+a = int(input("enter number:"))
+b = float(input("enter decimal number:"))
+c = str(100)
+print(type(a))
+print(type(b))
+print(type(c))
